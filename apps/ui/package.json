@@ -1,0 +1,50 @@
+{
+  "name": "@porto/ui",
+  "private": true,
+  "type": "module",
+  "main": "./src/index.ts",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./panda-config": "./panda-porto-config.ts",
+    "./vite-plugin": "./vite-plugin.ts"
+  },
+  "scripts": {
+    "check": "biome check --write --unsafe",
+    "check:types": "tsc --noEmit",
+    "prepare": "panda codegen"
+  },
+  "dependencies": {
+    "cuer": "^0.0.2",
+    "unplugin-icons": "catalog:"
+  },
+  "peerDependencies": {
+    "@ariakit/react": "*",
+    "@pandacss/dev": "catalog:",
+    "porto": "*",
+    "postcss": "catalog:",
+    "react": ">=19",
+    "react-dom": ">=19"
+  },
+  "devDependencies": {
+    "@ariakit/react": "catalog:",
+    "@iconify/json": "catalog:",
+    "@microsoft/api-extractor": "^7.52.9",
+    "@pandacss/dev": "^0.54.0",
+    "@porto/apps": "workspace:*",
+    "@size-limit/preset-small-lib": "^11.1.6",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "porto": "workspace:*",
+    "postcss": "^8.5.6",
+    "rolldown-plugin-dts": "^0.14.2",
+    "size-limit": "^11.2.0",
+    "typescript": "catalog:",
+    "unplugin-dts": "1.0.0-beta.4",
+    "unplugin-icons": "catalog:",
+    "unplugin-isolated-decl": "^0.14.6",
+    "vite": "catalog:",
+    "vite-tsconfig-paths": "^5.1.4"
+  }
+}
