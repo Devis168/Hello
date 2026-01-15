@@ -1,0 +1,35 @@
+{
+  "name": "authentication-rainbowkit-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "build:types": "wrangler types --include-runtime=false",
+    "deploy": "vite build && wrangler deploy --keep-vars",
+    "dev": "vite",
+    "prepreview": "wrangler types --include-runtime=false",
+    "preview": "vite build && vite preview"
+  },
+  "dependencies": {
+    "@rainbow-me/rainbowkit": "^2.2.8",
+    "@tanstack/react-query": "^5",
+    "hono": "^4.10.3",
+    "porto": "latest",
+    "react": "^19.1",
+    "react-dom": "^19.1",
+    "viem": "^2.37.8",
+    "wagmi": "^2"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.13.18",
+    "@cloudflare/workers-types": "^4.20251014.0",
+    "@types/react": "^19.1",
+    "@types/react-dom": "^19.1",
+    "@vitejs/plugin-react": "^5.0.4",
+    "globals": "^16.4.0",
+    "typescript": "~5.9.3",
+    "vite": "^6.3.6",
+    "vite-plugin-mkcert": "^1.17.9",
+    "wrangler": "^4.45.3"
+  }
+}
