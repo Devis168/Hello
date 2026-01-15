@@ -1,0 +1,31 @@
+{
+  "name": "wagmi-example",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc -b && vite build",
+    "check:types": "tsc --noEmit",
+    "check:types_fast": "tsgo --noEmit",
+    "dev": "vite --port 5173",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@porto/apps": "workspace:*",
+    "@tanstack/react-query": "catalog:",
+    "porto": "workspace:*",
+    "react": "catalog:",
+    "react-dom": "catalog:",
+    "viem": "catalog:",
+    "wagmi": "catalog:"
+  },
+  "devDependencies": {
+    "@tanstack/react-query-devtools": "catalog:",
+    "@types/react": "catalog:",
+    "@types/react-dom": "catalog:",
+    "@vitejs/plugin-react": "catalog:",
+    "globals": "catalog:",
+    "typescript": "catalog:",
+    "vite": "catalog:",
+    "vite-plugin-mkcert": "catalog:"
+  }
+}
